@@ -1,0 +1,98 @@
+# ====================================
+# AgentMates - Hardened .gitignore
+# ====================================
+
+# ============ SECRETS (CRITICAL) ============
+# Environment files (may contain secrets)
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API keys and credentials
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+.credentials
+*.secret
+
+# ============ DEPENDENCIES ============
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+
+# ============ BUILD OUTPUTS ============
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# ============ CACHE ============
+.cache/
+.turbo/
+.vercel/
+.swc/
+
+# ============ LOGS ============
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============ TESTING ============
+coverage/
+.nyc_output/
+*.lcov
+
+# ============ IDE / EDITORS ============
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# ============ OS FILES ============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============ DATABASE ============
+*.db
+*.sqlite
+*.sqlite3
+prisma/dev.db
+prisma/dev.db-journal
+
+# ============ MISC ============
+*.bak
+*.tmp
+*.temp
+.temp/
+tmp/
+
+# ============ SENTRY ============
+.sentryclirc
+
+# ============ DOCKER ============
+docker-compose.override.yml
